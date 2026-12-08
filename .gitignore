@@ -36,3 +36,8 @@ out/
 
 ### VS Code ###
 .vscode/
+
+### Python / Anki ###
+.venv/
+__pycache__/
+anki/out/
